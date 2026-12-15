@@ -1,5 +1,9 @@
 # Bible du corpus — Silent Hill
 
+## Inventaire nominatif de production — 15 décembre 2026
+
+Le [registre nominatif JSON](production/franchise-inventory-20261215.json) recense les 230 profils, 123 stages et 55 commandes projectile sans bitmap dédié, avec les SHA des sources. Il distingue les candidats visuels, les absences et les vues historiques à revoir. Les 78 propositions d'extension humaine sont à vérifier par œuvre et alias ; elles ne sont pas admises automatiquement au combat. Le registre ne certifie pas la fidélité 1:1 et ne prétend pas couvrir tous les éléments des 66 notices. Les armes, costumes, véhicules, machines, objets et supports secondaires restent à inventorier individuellement. Aucun changement runtime ni classeur dans cette passe.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
