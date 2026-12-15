@@ -17,6 +17,10 @@ Le [registre de comparaison](production/franchise-candidate-review-20261215.json
 
 Le [registre boss et environnement](production/franchise-boss-environment-inventory-20261215.json) recense 75 profils boss, leurs rôles, variantes et lacunes graphiques, ainsi que 417 occurrences de motifs de décor (126 noms distincts) et les dangers, interactions et pistes de référence des 123 stages. Un motif déclaré n'est pas une preuve de sprite indépendant ; la présence physique et la fidélité des assets restent à contrôler.
 
+### Narration, Dénouements, projectiles et équipements
+
+Le [registre narration et effets](production/franchise-narrative-effects-inventory-20261215.json) indexe les 460 Dénouements individuels, 123 Dénouements de stage, 15 Chroniques, 11 définitions bitmap de projectile, 6 chemins d'illustrations narratives et les propositions de présentation des 230 profils. Les 49 champs d'arme non vides incluent la valeur `none` ; les 20 autres motifs distincts ne constituent pas une preuve d'asset indépendant. Les définitions et propositions ne prouvent ni leur réalisation complète ni une fidélité 1:1.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
