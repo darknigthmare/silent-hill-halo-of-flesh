@@ -13,6 +13,10 @@ Le [registre nominatif JSON](production/franchise-inventory-20261215.json) recen
 
 Le [registre de comparaison](production/franchise-candidate-review-20261215.json) couvre les 294 pistes et les 66 notices. Deux correspondances nominales exactes sont détectées : Little Baroness (`arcade_ship`) et Wheelman (`downpour_wheelman_116`). Les 292 autres ne sont pas déclarées absentes sans contrôle des alias et assets. 38 notices n'ont aucun groupe runtime associé ; les supports documentaires et éditions ne nécessitent pas automatiquement un groupe propre. Les liens agrégés ne prouvent pas la couverture d'une édition.
 
+### Boss, décors et environnement
+
+Le [registre boss et environnement](production/franchise-boss-environment-inventory-20261215.json) recense 75 profils boss, leurs rôles, variantes et lacunes graphiques, ainsi que 417 occurrences de motifs de décor (126 noms distincts) et les dangers, interactions et pistes de référence des 123 stages. Un motif déclaré n'est pas une preuve de sprite indépendant ; la présence physique et la fidélité des assets restent à contrôler.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
