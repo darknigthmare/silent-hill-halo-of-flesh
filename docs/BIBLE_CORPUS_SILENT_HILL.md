@@ -9,6 +9,10 @@ Le [registre nominatif JSON](production/franchise-inventory-20261215.json) recen
 - [Croisement des 66 notices, 4 600 commandes et 230 profils graphiques](production/franchise-inventory-crosswalk-20261215.json).
 - [216 pistes nominatives d’extension](production/franchise-expansion-candidates-20261215.json) : 78 armes, 13 véhicules, 2 entités mécaniques, 35 objets, 54 lieux, 12 pistes de costumes, 20 personnages et 2 ennemis. Ces pistes ne sont pas des absences confirmées ; les références, alias et assets doivent être vérifiés. Les deux entités mécaniques sont déjà cataloguées dans le roster. Les groupes de costumes doivent être détaillés individuellement.
 
+### Contrôle des doublons et couverture par œuvre
+
+Le [registre de comparaison](production/franchise-candidate-review-20261215.json) couvre les 294 pistes et les 66 notices. Deux correspondances nominales exactes sont détectées : Little Baroness (`arcade_ship`) et Wheelman (`downpour_wheelman_116`). Les 292 autres ne sont pas déclarées absentes sans contrôle des alias et assets. 38 notices n'ont aucun groupe runtime associé ; les supports documentaires et éditions ne nécessitent pas automatiquement un groupe propre. Les liens agrégés ne prouvent pas la couverture d'une édition.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
