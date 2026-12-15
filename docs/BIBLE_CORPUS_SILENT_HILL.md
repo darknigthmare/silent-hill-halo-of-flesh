@@ -4,6 +4,11 @@
 
 Le [registre nominatif JSON](production/franchise-inventory-20261215.json) recense les 230 profils, 123 stages et 55 commandes projectile sans bitmap dédié, avec les SHA des sources. Il distingue les candidats visuels, les absences et les vues historiques à revoir. Les 78 propositions d'extension humaine sont à vérifier par œuvre et alias ; elles ne sont pas admises automatiquement au combat. Le registre ne certifie pas la fidélité 1:1 et ne prétend pas couvrir tous les éléments des 66 notices. Les armes, costumes, véhicules, machines, objets et supports secondaires restent à inventorier individuellement. Aucun changement runtime ni classeur dans cette passe.
 
+### Registres complémentaires
+
+- [Croisement des 66 notices, 4 600 commandes et 230 profils graphiques](production/franchise-inventory-crosswalk-20261215.json).
+- [216 pistes nominatives d’extension](production/franchise-expansion-candidates-20261215.json) : 78 armes, 13 véhicules, 2 entités mécaniques, 35 objets, 54 lieux, 12 pistes de costumes, 20 personnages et 2 ennemis. Ces pistes ne sont pas des absences confirmées ; les références, alias et assets doivent être vérifiés. Les deux entités mécaniques sont déjà cataloguées dans le roster. Les groupes de costumes doivent être détaillés individuellement.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
