@@ -41,6 +41,10 @@ La [file de résolution](production/franchise-edition-resolution-backlog-2026121
 
 Le [registre des œuvres secondaires](production/franchise-secondary-works-backlog-20261216.json) ajoute 44 pistes nominatives réparties sur 15 œuvres et 38 fiches de recherche par notice sans groupe runtime. Les noms sont des pistes non vérifiées, parfois déjà présentes dans les registres précédents ; les liens bibliographiques des œuvres ne prouvent pas les identités individuelles. Aucun ajout runtime ni absence confirmée n'est déduit de ces pistes.
 
+### Trilogie mobile — recensement sur sources
+
+Le [recensement mobile](production/franchise-mobile-source-census-20261216.json) ajoute 92 entrées documentées par les guides spécialisés des trois jeux (42 Orphan, 24 Mobile 2, 26 Mobile 3). Les noms descriptifs de monstres ne sont pas des appellations officielles. Aucun groupe mobile dédié n'existe dans le moteur ; les assets individuels et la fidélité visuelle restent à vérifier. Recensement partiel, à compléter sur les jeux originaux.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
