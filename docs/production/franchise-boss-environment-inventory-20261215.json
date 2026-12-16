@@ -1,0 +1,6727 @@
+{
+  "schemaVersion": 1,
+  "scope": "Existing boss and environment definitions; declared motifs do not prove independent assets",
+  "inputs": [
+    {
+      "path": "roster.json",
+      "sha": "b5c03d01a750ee3ae03e2e770c27abc5591bdd5e"
+    },
+    {
+      "path": "stages.json",
+      "sha": "71b1586179588189fe2e5422034364388347562b"
+    },
+    {
+      "path": "franchise-candidate-review-20261215.json",
+      "sha": "3fc3f069b5411858b27be06907f4c2fcf0ae7d82"
+    },
+    {
+      "path": "inventory.json",
+      "sha": "a05f7710cadcd65db57ba0237b633a471e359867"
+    }
+  ],
+  "bosses": [
+    {
+      "id": "sh1_split_head_014",
+      "name": "Split Head",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_BOSSES",
+        "CL_SH1_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh1_twinfeeler_015",
+      "name": "Twinfeeler",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_BOSSES",
+        "CL_SH1_CREATURES",
+        "EXT10_REF_TWINFEELER_COMMENTARY_MODEL_20261026",
+        "EXT10_REF_TWINFEELER_PIT_20261026",
+        "CL_SH1_09_NIGHTMARE_CENTRAL_SILENT_HILL"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh1_floatstinger_016",
+      "name": "Floatstinger",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_BOSSES",
+        "CL_SH1_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh1_monster_cybil_017",
+      "name": "Monster Cybil",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_14_LAKESIDE_AMUSEMENT_PARK",
+        "CL_SH1_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh1_incubator_018",
+      "name": "Incubator",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh1_incubus_019",
+      "name": "Incubus",
+      "source": "sh1",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH1 original 1999, région à fixer",
+      "referenceIds": [
+        "CL_SH1_BOSSES",
+        "CL_SH1_CREATURES"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_flesh_lip_027",
+      "name": "Flesh Lip",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_05_BROOKHAVEN_HOSPITAL",
+        "CL_SH2_CREATURES",
+        "CL_SH2_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_abstract_daddy_028",
+      "name": "Abstract Daddy",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_10_THE_LABYRINTH",
+        "CL_SH2_CREATURES",
+        "CL_SH2_ENEMIES",
+        "CL_SH2_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_red_pyramid_thing_great_knife_029",
+      "name": "Red Pyramid Thing — Great Knife",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_03_BLUE_CREEK_APTS",
+        "CL_SH2_BOSSES",
+        "CL_SH2_ENEMIES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_red_pyramid_thing_spear_030",
+      "name": "Red Pyramid Thing — Spear",
+      "source": "sh2",
+      "variantOf": "Red Pyramid Thing",
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_BOSSES",
+        "CL_SH2_06_NIGHTMARE_HOSPITAL"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_twin_pyramid_heads_031",
+      "name": "Twin Pyramid Heads",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "multi-body",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_eddie_dombrowski_032",
+      "name": "Eddie Dombrowski",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_10_THE_LABYRINTH",
+        "CL_SH2_BOSSES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh2_maria_final_manifestation_033",
+      "name": "Maria — Final Manifestation",
+      "source": "sh2",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_BOSSES",
+        "CL_SH2_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": true
+    },
+    {
+      "id": "sh2_mary_final_manifestation_034",
+      "name": "Mary — Final Manifestation",
+      "source": "sh2",
+      "variantOf": "Maria — Final Manifestation",
+      "role": "combatant",
+      "edition": "SH2 original 2001 / édition Born from a Wish selon fiche",
+      "referenceIds": [
+        "CL_SH2_BOSSES",
+        "CL_SH2_CREATURES"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_split_worm_046",
+      "name": "Split Worm",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_BOSSES",
+        "CL_SH3_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_missionary_047",
+      "name": "Missionary",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_09_DAISY_VILLA_APARTMENTS",
+        "CL_SH3_BOSSES",
+        "CL_SH3_CREATURES",
+        "EXT10_REF_MISSIONARY_COMMENTARY_MODEL_20261026",
+        "EXT10_REF_MISSIONARY_GAME_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_leonard_wolf_048",
+      "name": "Leonard Wolf",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_12_NIGHTMARE_HOSPITAL",
+        "CL_SH3_BOSSES",
+        "CL_SH3_CREATURES",
+        "EXT10_REF_LEONARD_COMMENTARY_MODEL_20261026",
+        "EXT10_REF_LEONARD_GAME_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_memory_of_alessa_049",
+      "name": "Memory of Alessa",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_13_LAKESIDE_AMUSEMENT_PARK",
+        "CL_SH3_BOSSES",
+        "EXT10_REF_ALESSA_COMMENTARY_MODEL_20261026",
+        "EXT10_REF_ALESSA_GAME_20261026",
+        "CL_SH3_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_god_050",
+      "name": "God",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_BOSSES",
+        "CL_SH3_CREATURES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh3_sewer_creature_052",
+      "name": "Sewer Creature",
+      "source": "sh3",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "SH3 original 2003",
+      "referenceIds": [
+        "CL_SH3_05_UNDERPASS"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "sh4_man_with_the_coat_067",
+      "name": "Man with the Coat",
+      "source": "sh4",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH4 original 2004",
+      "referenceIds": [
+        "CL_SH4_ENEMIES"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh4_one_truth_070",
+      "name": "One Truth",
+      "source": "sh4",
+      "variantOf": null,
+      "role": "multi-body",
+      "edition": "SH4 original 2004",
+      "referenceIds": [
+        "CL_ONE_TRUTH",
+        "EXT10_SH4_BOSSES_20261026",
+        "EXT10_SH4_BUILDING_SECOND_GUIDE_20261026",
+        "EXT10_REF_ONE_TRUTH_GAME_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "sh4_sacrificed_walter_071",
+      "name": "Sacrificed Walter",
+      "source": "sh4",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "SH4 original 2004",
+      "referenceIds": [
+        "CL_SH4_13_OUTSIDE_ROOM_302"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "sh4_walter_sullivan_072",
+      "name": "Walter Sullivan",
+      "source": "sh4",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": "SH4 original 2004",
+      "referenceIds": [
+        "CL_SH4_13_OUTSIDE_ROOM_302",
+        "EXT10_SH4_BOSSES_20261026",
+        "EXT10_REF_WALTER_ROOM_20261026",
+        "EXT10_REF_WALTER_GAME_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "origins_the_butcher_081",
+      "name": "The Butcher",
+      "source": "origins",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT02"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "origins_memory_of_helen_grady_082",
+      "name": "Memory of Helen Grady",
+      "source": "origins",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT02"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "origins_memory_of_richard_grady_083",
+      "name": "Memory of Richard Grady",
+      "source": "origins",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT02"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "origins_demon_084",
+      "name": "Demon",
+      "source": "origins",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT02"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_curtis_ackers",
+      "name": "Curtis Ackers",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT06",
+        "EXT11_REF_HC_CURTIS_RENDER_20261028"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_bogeyman_092",
+      "name": "Bogeyman",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "Silent Hill: Homecoming (2008, version commerciale)",
+      "referenceIds": [
+        "EXT05",
+        "EXT06",
+        "HC_ENEMIES_20261023"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_sepulcher_093",
+      "name": "Sepulcher",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT05",
+        "EXT06"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_scarlet_doll_form_094",
+      "name": "Scarlet — Doll Form",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT05",
+        "EXT06"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_scarlet_spider_form_095",
+      "name": "Scarlet — Spider Form",
+      "source": "homecoming",
+      "variantOf": "Scarlet",
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT06"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_asphyxia_096",
+      "name": "Asphyxia",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "multi-body",
+      "edition": null,
+      "referenceIds": [
+        "EXT05",
+        "EXT06"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_amnion_hanging_form_097",
+      "name": "Amnion — Hanging Form",
+      "source": "homecoming",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT05",
+        "EXT06"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "homecoming_amnion_exposed_form_098",
+      "name": "Amnion — Exposed Form",
+      "source": "homecoming",
+      "variantOf": "Amnion",
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT05",
+        "EXT06"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "downpour_void_113",
+      "name": "Void",
+      "source": "downpour",
+      "variantOf": null,
+      "role": "environmental-obstacle",
+      "edition": "Silent Hill: Downpour (2012, version commerciale)",
+      "referenceIds": [
+        "EXT10",
+        "EXT_DP_PITSTOP_20261023"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "downpour_bogeyman_115",
+      "name": "Bogeyman",
+      "source": "downpour",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT65"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "downpour_wheelman_116",
+      "name": "Wheelman",
+      "source": "downpour",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT66",
+        "EXT9_REF_DOWNPOUR_END_11_20261026",
+        "EXT9_REF_DOWNPOUR_END_12_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "downpour_anne_cunningham",
+      "name": "Anne Cunningham",
+      "source": "downpour",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT66",
+        "EXT9_REF_DOWNPOUR_END_13_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "arcade_mama_117",
+      "name": "Mama",
+      "source": "arcade",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT13",
+        "EXT16"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "arcade_phantom_118",
+      "name": "Phantom",
+      "source": "arcade",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT13",
+        "EXT17"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "arcade_greedy_worm_arcade_119",
+      "name": "Greedy Worm — Arcade",
+      "source": "arcade",
+      "variantOf": "Greedy Worm",
+      "role": "scripted-encounter",
+      "edition": null,
+      "referenceIds": [
+        "EXT13"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "arcade_split_worm_arcade",
+      "name": "Split Worm — Arcade",
+      "source": "arcade",
+      "variantOf": "Split Worm",
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT13",
+        "EXT15"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "arcade_red_pyramid_thing_arcade",
+      "name": "Red Pyramid Thing — Arcade",
+      "source": "arcade",
+      "variantOf": "Red Pyramid Thing",
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT13",
+        "EXT15"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": true
+    },
+    {
+      "id": "arcade_tuberculosis",
+      "name": "Tuberculosis",
+      "source": "arcade",
+      "variantOf": null,
+      "role": "unverified",
+      "edition": null,
+      "referenceIds": [
+        "EXT13",
+        "EXT18"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_flesh_lips_134",
+      "name": "Flesh Lips",
+      "source": "bom",
+      "variantOf": "Flesh Lip",
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT20"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_mother_135",
+      "name": "Mother",
+      "source": "bom",
+      "variantOf": null,
+      "role": "environmental-obstacle",
+      "edition": "Silent Hill: Book of Memories (2012, PS Vita)",
+      "referenceIds": [
+        "EXT20"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_valtiel_136",
+      "name": "Valtiel",
+      "source": "bom",
+      "variantOf": "Valtiel",
+      "role": "noncombatant",
+      "edition": "Silent Hill: Book of Memories (2012, PS Vita)",
+      "referenceIds": [
+        "EXT21"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_fire_guardian_137",
+      "name": "Fire Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT22"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_wood_guardian_138",
+      "name": "Wood Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "stationary-boss",
+      "edition": null,
+      "referenceIds": [
+        "EXT23"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_light_guardian_140",
+      "name": "Light Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT20"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_water_guardian_141",
+      "name": "Water Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT20",
+        "EXT26"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_earth_guardian_142",
+      "name": "Earth Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT24",
+        "EXT20",
+        "EXT12_REF_BOM_EARTH_GUARDIAN_142_VIEW_1_20261101",
+        "EXT12_REF_BOM_EARTH_GUARDIAN_142_VIEW_2_20261101"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_blood_guardian_143",
+      "name": "Blood Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "multi-body",
+      "edition": null,
+      "referenceIds": [
+        "EXT20"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "bom_steel_guardian_146",
+      "name": "Steel Guardian",
+      "source": "bom",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT25",
+        "EXT26",
+        "EXT20",
+        "EXT12_REF_BOM_STEEL_GUARDIAN_146_VIEW_1_20261101",
+        "EXT12_REF_BOM_STEEL_GUARDIAN_146_VIEW_2_20261101"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shortmessage_sakura_head_150",
+      "name": "Sakura Head",
+      "source": "shortmessage",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "Silent Hill: The Short Message (2024, PS5)",
+      "referenceIds": [
+        "EXT29",
+        "EXT31",
+        "EXT30"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_kamugara_157",
+      "name": "Kamugara",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT33"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_dark_hatcher_160",
+      "name": "Dark Hatcher",
+      "source": "shf",
+      "variantOf": "Hatcher",
+      "role": "environmental-obstacle",
+      "edition": null,
+      "referenceIds": [
+        "EXT33"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_sakuko_like_entity_162",
+      "name": "Sakuko-Like Entity",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT69"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_rinko_like_entity_163",
+      "name": "Rinko-Like Entity",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT68"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_hinako_s_father_164",
+      "name": "Hinako’s Father",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT71"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_hinako_s_mother_165",
+      "name": "Hinako’s Mother",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT71"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_shiromuku_166",
+      "name": "Shiromuku",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT70"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_tsukumogami_167",
+      "name": "Tsukumogami",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT43",
+        "EXT72"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_shichibi_168",
+      "name": "Shichibi",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT67"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "shf_kyubi_169",
+      "name": "Kyubi",
+      "source": "shf",
+      "variantOf": null,
+      "role": "combatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT72",
+        "EXT45"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "film_red_pyramid_film_175",
+      "name": "Red Pyramid — Film",
+      "source": "film",
+      "variantOf": "Red Pyramid Thing",
+      "role": "scripted-encounter",
+      "edition": "Silent Hill (2006, film de Christophe Gans)",
+      "referenceIds": [
+        "EXT47",
+        "EXT49",
+        "EXT48"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": true
+    },
+    {
+      "id": "film_mannequin_monster_176",
+      "name": "Mannequin Monster",
+      "source": "film",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "Silent Hill: Revelation (2012, film de Michael J. Bassett)",
+      "referenceIds": [
+        "EXT50",
+        "EXT53",
+        "EXT_REVELATION_BASSETT_DC_20261026",
+        "EXT_REVELATION_COMPARISON_20261026",
+        "EXT_REVELATION_BASSETT_BD_20261026"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "film_missionary_revelation_177",
+      "name": "Missionary — Revelation",
+      "source": "film",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": "Silent Hill: Revelation (2012, film de Michael J. Bassett)",
+      "referenceIds": [
+        "EXT50",
+        "EXT52",
+        "EXT_REVELATION_CREDITS_20261026",
+        "EXT_REVELATION_COMPARISON_20261026"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "film_red_pyramid_thing_return_to_silent_hill",
+      "name": "Red Pyramid Thing — Return to Silent Hill",
+      "source": "film",
+      "variantOf": "Red Pyramid Thing",
+      "role": "unverified",
+      "edition": null,
+      "referenceIds": [
+        "EXT55"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "film_fused_mattress_manifestation_return",
+      "name": "Fused Mattress Manifestation — Return",
+      "source": "film",
+      "variantOf": null,
+      "role": "unverified",
+      "edition": null,
+      "referenceIds": [
+        "EXT54",
+        "EXT55",
+        "EXT56"
+      ],
+      "portraitMissing": true,
+      "spriteMissing": true,
+      "legacyReview": false
+    },
+    {
+      "id": "ascension_the_immolator_182",
+      "name": "The Immolator",
+      "source": "ascension",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": null,
+      "referenceIds": [
+        "EXT58",
+        "EXT57"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "ascension_the_collector_183",
+      "name": "The Collector",
+      "source": "ascension",
+      "variantOf": null,
+      "role": "noncombatant",
+      "edition": null,
+      "referenceIds": [
+        "EXT58",
+        "EXT60",
+        "EXT57"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    },
+    {
+      "id": "townfall_the_weight",
+      "name": "The Weight",
+      "source": "townfall",
+      "variantOf": null,
+      "role": "scripted-encounter",
+      "edition": null,
+      "referenceIds": [
+        "EXT62",
+        "EXT64"
+      ],
+      "portraitMissing": false,
+      "spriteMissing": false,
+      "legacyReview": false
+    }
+  ],
+  "props": [
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "name": "lockers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "name": "desks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "name": "fences",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "name": "corridor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "name": "ceiling-lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla",
+      "source": "sh1",
+      "name": "lamps",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "name": "chasm",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nowhere",
+      "source": "sh1",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nowhere",
+      "source": "sh1",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nowhere",
+      "source": "sh1",
+      "name": "fans",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nowhere",
+      "source": "sh1",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_amusement",
+      "source": "sh1",
+      "name": "carousel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_amusement",
+      "source": "sh1",
+      "name": "rides",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_amusement",
+      "source": "sh1",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh2",
+      "source": "sh2",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hotel_otherworld",
+      "source": "sh2",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hotel_otherworld",
+      "source": "sh2",
+      "name": "lobby",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hotel_otherworld",
+      "source": "sh2",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hotel_otherworld",
+      "source": "sh2",
+      "name": "firelight",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "name": "antenna",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "name": "roofline",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "name": "sky",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewers",
+      "source": "sh3",
+      "name": "canal",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewers",
+      "source": "sh3",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewers",
+      "source": "sh3",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewers",
+      "source": "sh3",
+      "name": "tunnel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "name": "train",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "name": "tiles",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "name": "platform",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "name": "tunnel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "name": "rails",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_world",
+      "source": "sh4",
+      "name": "wheelchairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_world",
+      "source": "sh4",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "riverside_motel",
+      "source": "origins",
+      "name": "rooms",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "riverside_motel",
+      "source": "origins",
+      "name": "neon",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "riverside_motel",
+      "source": "origins",
+      "name": "pool",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "riverside_motel",
+      "source": "origins",
+      "name": "parking",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shepherds_glen",
+      "source": "homecoming",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shepherds_glen",
+      "source": "homecoming",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shepherds_glen",
+      "source": "homecoming",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "grand_hotel",
+      "source": "homecoming",
+      "name": "lobby",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_school",
+      "source": "shattered",
+      "name": "frozen-architecture",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_school",
+      "source": "shattered",
+      "name": "ice-plane",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_school",
+      "source": "shattered",
+      "name": "snow",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "overlook",
+      "source": "downpour",
+      "name": "cells",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "name": "deck",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "name": "crates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "name": "hull",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "name": "waterline",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "name": "pages",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "name": "nexus",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "name": "glyphs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "graffiti",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "villa-shell",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "messages",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "name": "floral-growth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "phone",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "flowers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "houses",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "street",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "dark_shrine",
+      "source": "shf",
+      "name": "lanterns",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "dark_shrine",
+      "source": "shf",
+      "name": "ritual-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "school_shf",
+      "source": "shf",
+      "name": "flowers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "school_shf",
+      "source": "shf",
+      "name": "lockers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "school_shf",
+      "source": "shf",
+      "name": "ceiling-lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hinako_home",
+      "source": "shf",
+      "name": "rooms",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hinako_home",
+      "source": "shf",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hinako_home",
+      "source": "shf",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "name": "drums",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "name": "stalls",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "name": "lanterns",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "name": "booths",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "name": "procession",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_wood",
+      "source": "bom",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_wood",
+      "source": "bom",
+      "name": "moss",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_wood",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "mirrors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "runes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "pillars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "glyphs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "name": "void",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "pools",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "runes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "bridges",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "glyphs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "name": "void",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_earth",
+      "source": "bom",
+      "name": "rocks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_earth",
+      "source": "bom",
+      "name": "cracks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_earth",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_blood",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "gears",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "runes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "elemental-field",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "glyphs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "name": "void",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "name": "lockers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "name": "corridor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "name": "ceiling-lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_hospital",
+      "source": "film",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_church",
+      "source": "film",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_church",
+      "source": "film",
+      "name": "nave",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "cages",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "organic-wall",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "trees",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "lanterns",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "houses",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "street",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ascension_otherworld",
+      "source": "ascension",
+      "name": "runes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ascension_otherworld",
+      "source": "ascension",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ascension_otherworld",
+      "source": "ascension",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ascension_otherworld",
+      "source": "ascension",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "fans",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich_nightmare",
+      "source": "sh1",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "midwich_nightmare",
+      "source": "sh1",
+      "name": "corridor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "name": "chasm",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "name": "tunnel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "name": "canal",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_roof",
+      "source": "sh2",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_roof",
+      "source": "sh2",
+      "name": "roofline",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "brookhaven_roof",
+      "source": "sh2",
+      "name": "sky",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "prison_meat_locker",
+      "source": "sh2",
+      "name": "hooks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "prison_meat_locker",
+      "source": "sh2",
+      "name": "freezer",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeview",
+      "source": "sh2",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeview",
+      "source": "sh2",
+      "name": "lamps",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeview",
+      "source": "sh2",
+      "name": "lobby",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "baldwin_mansion",
+      "source": "sh2",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "baldwin_mansion",
+      "source": "sh2",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "baldwin_mansion",
+      "source": "sh2",
+      "name": "rooms",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_mall",
+      "source": "sh3",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hazel_subway",
+      "source": "sh3",
+      "name": "rails",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hazel_subway",
+      "source": "sh3",
+      "name": "platform",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hazel_subway",
+      "source": "sh3",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hazel_subway",
+      "source": "sh3",
+      "name": "tunnel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "name": "tunnel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "name": "canal",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hilltop_center",
+      "source": "sh3",
+      "name": "desks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "hilltop_center",
+      "source": "sh3",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "name": "fans",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "name": "blood",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "mirrors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_sh3",
+      "source": "sh3",
+      "name": "carousel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_sh3",
+      "source": "sh3",
+      "name": "rides",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "lakeside_sh3",
+      "source": "sh3",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "forest_world",
+      "source": "sh4",
+      "name": "trees",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "forest_world",
+      "source": "sh4",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "forest_world",
+      "source": "sh4",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "building_world",
+      "source": "sh4",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "building_world",
+      "source": "sh4",
+      "name": "stairwell",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "building_world",
+      "source": "sh4",
+      "name": "shaft",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "outside_room_302",
+      "source": "sh4",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "outside_room_302",
+      "source": "sh4",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "outside_room_302",
+      "source": "sh4",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "outside_room_302",
+      "source": "sh4",
+      "name": "hallway",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "name": "runes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "mirrors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "artaud_theater",
+      "source": "origins",
+      "name": "stage",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "artaud_theater",
+      "source": "origins",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "artaud_theater",
+      "source": "origins",
+      "name": "spotlights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "artaud_theater",
+      "source": "origins",
+      "name": "spotlight",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "name": "stage",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "name": "flesh",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "name": "spotlight",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_hc",
+      "source": "homecoming",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_hc",
+      "source": "homecoming",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "police_station_hc",
+      "source": "homecoming",
+      "name": "bars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "police_station_hc",
+      "source": "homecoming",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "town_hall_hc",
+      "source": "homecoming",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "town_hall_hc",
+      "source": "homecoming",
+      "name": "corridor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "town_hall_hc",
+      "source": "homecoming",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "town_hall_hc",
+      "source": "homecoming",
+      "name": "ceiling-lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "prison_hc",
+      "source": "homecoming",
+      "name": "bars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "prison_hc",
+      "source": "homecoming",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "prison_hc",
+      "source": "homecoming",
+      "name": "cells",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shepherd_house_hc",
+      "source": "homecoming",
+      "name": "rooms",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "name": "dolls",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "name": "flesh",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "name": "organic-wall",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "cars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "ice",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "frozen-architecture",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "ice-plane",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "name": "snow",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sm",
+      "source": "shattered",
+      "name": "frozen-architecture",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sm",
+      "source": "shattered",
+      "name": "ice-plane",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_hospital_sm",
+      "source": "shattered",
+      "name": "snow",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_mall_sm",
+      "source": "shattered",
+      "name": "frozen-architecture",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_mall_sm",
+      "source": "shattered",
+      "name": "ice-plane",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "nightmare_mall_sm",
+      "source": "shattered",
+      "name": "snow",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "devils_pit",
+      "source": "downpour",
+      "name": "cave",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "devils_pit",
+      "source": "downpour",
+      "name": "shaft",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "devils_pit",
+      "source": "downpour",
+      "name": "rock",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "centennial_building",
+      "source": "downpour",
+      "name": "desks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "centennial_building",
+      "source": "downpour",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "centennial_building",
+      "source": "downpour",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "name": "bells",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "name": "nave",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "name": "symbols",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "name": "cars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "name": "void",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "name": "impossible-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "name": "black-center",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "bars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "cells",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "name": "watchtower",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "name": "signs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "name": "vents",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "name": "roofline",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "name": "sky",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_historical",
+      "source": "arcade",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_historical",
+      "source": "arcade",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_historical",
+      "source": "arcade",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "name": "bars",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "name": "cells",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "name": "watchtower",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_graveyard",
+      "source": "arcade",
+      "name": "graves",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_graveyard",
+      "source": "arcade",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_graveyard",
+      "source": "arcade",
+      "name": "altar",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_graveyard",
+      "source": "arcade",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "name": "boat",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "name": "fog",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "name": "shore",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1918",
+      "source": "arcade",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1918",
+      "source": "arcade",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1918",
+      "source": "arcade",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1993",
+      "source": "arcade",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1993",
+      "source": "arcade",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1993",
+      "source": "arcade",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_1993",
+      "source": "arcade",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "name": "escalator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "name": "shutters",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "name": "signage",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "name": "carousel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "name": "wheel",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "name": "booths",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "name": "rides",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "name": "fence",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "name": "antenna",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "name": "flowers",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "name": "roofline",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "name": "sky",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "graffiti",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "stairwell",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "doors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "name": "shaft",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shimizu_residence",
+      "source": "shf",
+      "name": "rooms",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "shimizu_residence",
+      "source": "shf",
+      "name": "stairs",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "corrupted_ebisugaoka",
+      "source": "shf",
+      "name": "procession",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "name": "shops",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "name": "chasm",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "name": "facades",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "name": "fireplace",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "name": "lobby",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "name": "firelight",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "name": "portraits",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "name": "lights",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "name": "frames",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "name": "corridor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "name": "water",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "name": "boats",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "name": "crtv",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "name": "pier",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_residential",
+      "source": "townfall",
+      "name": "road",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_residential",
+      "source": "townfall",
+      "name": "houses",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_residential",
+      "source": "townfall",
+      "name": "street",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "st_amelia_residential",
+      "source": "townfall",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "beds",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "monitors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "crtv",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "ward",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "curtains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "name": "monitor",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ceg_tower",
+      "source": "townfall",
+      "name": "desks",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ceg_tower",
+      "source": "townfall",
+      "name": "elevator",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ceg_tower",
+      "source": "townfall",
+      "name": "crtv",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "ceg_tower",
+      "source": "townfall",
+      "name": "windows",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods",
+      "source": "townfall",
+      "name": "trees",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods",
+      "source": "townfall",
+      "name": "roots",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods",
+      "source": "townfall",
+      "name": "crtv",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods",
+      "source": "townfall",
+      "name": "fog-bank",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "trees",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "metal",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "crtv",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "pipes",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "monitors",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "metal",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "grates",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "chains",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "name": "industrial-depth",
+      "kind": "declared-render-motif",
+      "assetStatus": "not-individually-verified"
+    }
+  ],
+  "hazards": [
+    {
+      "stageId": "midwich",
+      "source": "sh1",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "midwich:reference:2",
+          "name": "Battant entrouvert, appui fixe",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "alchemilla",
+      "source": "sh1",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "alchemilla:reference:2",
+          "name": "Ventilateur derrière sa protection",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "alchemilla:reference:3",
+          "name": "Voyant après impact",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "old_silent_hill",
+      "source": "sh1",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "old_silent_hill:reference:2",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "old_silent_hill:reference:1",
+          "name": "Neige dans la profondeur",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "nowhere",
+      "source": "sh1",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "sirenCall"
+      ],
+      "interactions": [
+        {
+          "id": "nowhere_sirenCall_1",
+          "event": "sirenCall",
+          "name": "APPEL DE LA SIRÈNE",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Espace composite sans carte de SH1 ; choisir les salles exactes avant assemblage.",
+          "referenceIds": [
+            "CL_SH1_15_NOWHERE"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "nowhere:reference:2",
+          "name": "Lumières successives vers la porte",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "lakeside_amusement",
+      "source": "sh1",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "lakeside_amusement:reference:2",
+          "name": "Rotation de fond du manège SH1",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "woodside",
+      "source": "sh2",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "woodside:reference:1",
+          "name": "Horloge haute de l’appartement208",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "woodside:reference:2",
+          "name": "Téléviseur de l’appartement208",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "woodside:reference:3",
+          "name": "Volets à lattes de l’appartement208",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "blue_creek",
+      "source": "sh2",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceRailingReply"
+      ],
+      "interactions": [
+        {
+          "id": "blue_creek_referenceRailingReply_1",
+          "event": "referenceRailingReply",
+          "name": "Rampe fixée au-dessus de l’escalier noyé",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Un choc contre la rampe produit une vibration métallique et une goutte dans l’eau.",
+          "referenceIds": [
+            "CL_SH2_03_BLUE_CREEK_APTS"
+          ],
+          "proposalId": "blue_creek:reference:3",
+          "zone": {
+            "x": 0.55,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "blue_creek:reference:1",
+          "name": "Porte fermée du palier",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "blue_creek:reference:2",
+          "name": "Eau au pied des marches",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "blue_creek:reference:4",
+          "name": "Enduit dégradé de l’escalier",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "blue_creek:reference:3",
+          "name": "Rampe fixée au-dessus de l’escalier noyé",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "brookhaven_sh2",
+      "source": "sh2",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "brookhaven_sh2:reference:2",
+          "name": "Panneaux de l’ascenseur au bout du couloir B1",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "toluca_prison",
+      "source": "sh2",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "toluca_prison:reference:1",
+          "name": "Panneau du gibet de la cour",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "labyrinth",
+      "source": "sh2",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "labyrinth:reference:1",
+          "name": "Pied et table de BoxofFaces",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "labyrinth:reference:2",
+          "name": "Cube de BoxofFaces, orientation fixe",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "labyrinth:reference:3",
+          "name": "Panneaux perforés de la commande",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "hotel_otherworld",
+      "source": "sh2",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceDustRelease"
+      ],
+      "interactions": [
+        {
+          "id": "hotel_otherworld_referenceDustRelease_1",
+          "event": "referenceDustRelease",
+          "name": "Poussière dans un faisceau de fond",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Une secousse détache seulement de la poussière du haut du mur, sans incendie inventé.",
+          "referenceIds": [
+            "CL_SH2_13_NIGHTMARE_HOTEL"
+          ],
+          "proposalId": "hotel_otherworld:reference:3",
+          "zone": {
+            "x": 0.73,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "hotel_otherworld:reference:2",
+          "name": "Ondes à niveau d’eau constant",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "hotel_otherworld:reference:3",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "shopping_mall",
+      "source": "sh3",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "shopping_mall:reference:1",
+          "name": "Stores de Happy Burger",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "shopping_mall:reference:2",
+          "name": "Table et condiments de Happy Burger",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "shopping_mall:reference:3",
+          "name": "Chaises de Happy Burger",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "brookhaven_sh3",
+      "source": "sh3",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "brookhaven_sh3:reference:2",
+          "name": "Ondes à niveau d’eau constant",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "church",
+      "source": "sh3",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "church:reference:1",
+          "name": "Autel de la chapelle initiale",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "church:reference:2",
+          "name": "Cierges de la chapelle initiale",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "church:reference:3",
+          "name": "Triple vitrage de la chapelle",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "apartment_roof",
+      "source": "sh3",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "sewers",
+      "source": "sh3",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "sewers:reference:2",
+          "name": "Câble sur la passerelle, eau à niveau fixe",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "room_302",
+      "source": "sh4",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "room_302:reference:1",
+          "name": "Porte enchaînée de l’entrée",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "room_302:reference:2",
+          "name": "Plafonnier rond de l’entrée",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "room_302:reference:3",
+          "name": "Kitchenette adjacente à l’entrée",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "subway_world",
+      "source": "sh4",
+      "declaredHazard": "chainSweep",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "subway_world:reference:2",
+          "name": "Panneaux d’une voiture arrêtée",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "water_prison",
+      "source": "sh4",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "water_prison:reference:1",
+          "name": "Volant de la surveillance2F",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "water_prison:reference:2",
+          "name": "Œilletons de la surveillance2F",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "water_prison:reference:3",
+          "name": "Puits central de la surveillance2F",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "apartment_world",
+      "source": "sh4",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "apartment_world:reference:1",
+          "name": "Bureau du concierge105",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "apartment_world:reference:2",
+          "name": "Chaise tubulaire du bureau105",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "apartment_world:reference:3",
+          "name": "Partition à barreaux du bureau105",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "hospital_world",
+      "source": "sh4",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "hospital_world:reference:2",
+          "name": "Fauteuil abstrait dans le couloir du deuxième étage",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "cedar_grove",
+      "source": "origins",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "riverside_motel",
+      "source": "origins",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "riverside_motel:reference:1",
+          "name": "Enseigne intermittente",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "riverside_motel:reference:2",
+          "name": "Bord de rideau dans un courant faible",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "shepherds_glen",
+      "source": "homecoming",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "shepherds_glen:reference:1",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "shepherds_glen:reference:2",
+          "name": "Affiches sur le panneau de disparus",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "shepherds_glen:reference:3",
+          "name": "Lampe au-dessus du panneau de disparus",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "grand_hotel",
+      "source": "homecoming",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceSupportReply"
+      ],
+      "interactions": [
+        {
+          "id": "grand_hotel_referenceSupportReply_1",
+          "event": "referenceSupportReply",
+          "name": "Support suspendu de l’atrium Sepulcher",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Support du boss vibrant après impact",
+          "referenceIds": [
+            "EXT06",
+            "EXT05"
+          ],
+          "proposalId": "grand_hotel:reference:3",
+          "zone": {
+            "x": 0.73,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "grand_hotel:reference:2",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "grand_hotel:reference:3",
+          "name": "Support suspendu de l’atrium Sepulcher",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "grand_hotel:reference:4",
+          "name": "La poussière cesse de tomber et le support d’atrium garde un faible éclat",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "nightmare_school",
+      "source": "shattered",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "nightmare_school:reference:1",
+          "name": "Givre autour de la fenêtre de la cour",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_school:reference:2",
+          "name": "Buée dans le faisceau de la cour",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_school:reference:4",
+          "name": "La bordure givrée se stabilise, le faisceau froid s’adoucit",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "overlook",
+      "source": "downpour",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceGateReply"
+      ],
+      "interactions": [
+        {
+          "id": "overlook_referenceGateReply_1",
+          "event": "referenceGateReply",
+          "name": "Battant de fond du Block A Downpour",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Portes vibrant à distance",
+          "referenceIds": [
+            "EXT11"
+          ],
+          "proposalId": "overlook:reference:2",
+          "zone": {
+            "x": 0.72,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "overlook:reference:1",
+          "name": "Ombres des barreaux sur la coursive",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "overlook:reference:2",
+          "name": "Battant de fond du Block A Downpour",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_ship",
+      "source": "arcade",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "book_zone",
+      "source": "bom",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "looping_hall",
+      "source": "pt",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "looping_hall:reference:1",
+          "name": "Lanterne du second tronçon éclairé",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "looping_hall:reference:2",
+          "name": "Poste radio et meuble du couloir éclairé",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "looping_hall:reference:3",
+          "name": "Porte fermée du second tronçon",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "villa",
+      "source": "shortmessage",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "villa:reference:1",
+          "name": "Papier retenu au décor",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "ebisugaoka",
+      "source": "shf",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "ebisugaoka:reference:1",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "ebisugaoka:reference:2",
+          "name": "Fleurs rouges dans la bordure",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "ebisugaoka:reference:3",
+          "name": "Papier retenu au décor",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "versus-transition"
+    },
+    {
+      "stageId": "dark_shrine",
+      "source": "shf",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "dark_shrine:reference:1",
+          "name": "Lueur contenue des lanternes",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine:reference:2",
+          "name": "Corde du Hokora devant Shrine Vault",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine:reference:3",
+          "name": "Papier plié retenu au Hokora",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine:reference:4",
+          "name": "Corde et shide s’immobilisent, la lueur du Hokora se resserre",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "school_shf",
+      "source": "shf",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "school_shf:reference:2",
+          "name": "Poussière du tableau du bureau du personnel",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "school_shf:reference:4",
+          "name": "La craie cesse de dériver, la réglette reste le repère éclairé",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "hinako_home",
+      "source": "shf",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "hinako_home:reference:1",
+          "name": "Porte translucide du corridor d’entrée",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "hinako_home:reference:3",
+          "name": "Lumière au seuil du corridor familial",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "hinako_home:reference:4",
+          "name": "Le panneau s’apaise et le seuil garde un rectangle de lumière",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "festival_square",
+      "source": "shf",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "book_fire",
+      "source": "bom",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [
+        "emberFall"
+      ],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "book_fire:reference:1",
+          "name": "Feu visible sous une grille industrielle",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_fire:reference:2",
+          "name": "Braises derrière la grille Fire",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_fire:reference:4",
+          "name": "Les braises s’arrêtent et la grille garde une rougeur basse",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_wood",
+      "source": "bom",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [
+        "rootSnare"
+      ],
+      "allowedEvents": [
+        "referenceBarkReply"
+      ],
+      "interactions": [
+        {
+          "id": "book_wood_referenceBarkReply_1",
+          "event": "referenceBarkReply",
+          "name": "Écorce de l’arbre de lisière",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Poussière d’écorce après impact",
+          "referenceIds": [
+            "EXT21"
+          ],
+          "proposalId": "book_wood:reference:3",
+          "zone": {
+            "x": 0.22,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "book_wood:reference:2",
+          "name": "Vrilles confinées à la bordure",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_wood:reference:1",
+          "name": "Branches nues au bord de l’arène Wood",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_wood:reference:3",
+          "name": "Écorce de l’arbre de lisière",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_wood:reference:4",
+          "name": "Les branches se reposent et les extrémités de la lisière s’assombrissent",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_light",
+      "source": "bom",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_water",
+      "source": "bom",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [
+        "waterSurge"
+      ],
+      "allowedEvents": [
+        "waterRise"
+      ],
+      "interactions": [
+        {
+          "id": "book_water_waterRise_2",
+          "event": "waterRise",
+          "name": "MONTÉE DES EAUX",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Zone Water attestée dans Book of Memories; salle procédurale précise à choisir.",
+          "referenceIds": [
+            "EXT21"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "book_water:reference:1",
+          "name": "Ondes à niveau d’eau constant",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_earth",
+      "source": "bom",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [
+        "fallingDebris"
+      ],
+      "allowedEvents": [
+        "referenceEarthBlockReply"
+      ],
+      "interactions": [
+        {
+          "id": "book_earth_referenceEarthBlockReply_1",
+          "event": "referenceEarthBlockReply",
+          "name": "Bloc retenu dans la paroi minière",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Tremblement d’un bloc après impact",
+          "referenceIds": [
+            "EXT21"
+          ],
+          "proposalId": "book_earth:reference:3",
+          "zone": {
+            "x": 0.74,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "book_earth:reference:2",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_earth:reference:1",
+          "name": "Petites pierres dans la galerie minière Earth",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_earth:reference:3",
+          "name": "Bloc retenu dans la paroi minière",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_earth:reference:4",
+          "name": "Les petites pierres s’arrêtent et la poussière disparaît au pied de la galerie",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_blood",
+      "source": "bom",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [
+        "bloodTide"
+      ],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "book_blood:reference:1",
+          "name": "Lueur sur les surfaces rouges de Blood",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "book_blood:reference:4",
+          "name": "La lueur rouge des surfaces reste en une bande fixe et basse",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "book_steel",
+      "source": "bom",
+      "declaredHazard": "chainSweep",
+      "allowedHazards": [
+        "chainSweep"
+      ],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "antique_shop",
+      "source": "origins",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "church_hc",
+      "source": "homecoming",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "church_hc:reference:1",
+          "name": "Cierges de la nef de Holy Way",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "church_hc:reference:2",
+          "name": "Lumière du vitrage de Holy Way",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "church_hc:reference:3",
+          "name": "Panneau de l’orgue à cinq logements",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "underground_hc",
+      "source": "homecoming",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "underground_hc:reference:1",
+          "name": "Quatre tablettes couvertes de l’antichambre",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "underground_hc:reference:2",
+          "name": "Deux anneaux de la porte encore fermée",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "underground_hc:reference:3",
+          "name": "Colonnes des verrous cérémoniels",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "film_midwich",
+      "source": "film",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "sirenCall"
+      ],
+      "interactions": [
+        {
+          "id": "film_midwich_sirenCall_2",
+          "event": "sirenCall",
+          "name": "APPEL DE LA SIRÈNE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Ecole Midwich du film2006; sanitaires Colin et couloir Pyramid distincts.",
+          "referenceIds": [
+            "EXT49"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "film_midwich:reference:2",
+          "name": "Cendre dans la profondeur",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "film_hospital",
+      "source": "film",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "film_hospital:reference:1",
+          "name": "Voile de la chambre d’Alessa 2006",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "film_hospital:reference:4",
+          "name": "Le voile opaque se repose sur son cadre, un pli garde la lumière",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "film_church",
+      "source": "film",
+      "declaredHazard": "chainSweep",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "sirenCall"
+      ],
+      "interactions": [
+        {
+          "id": "film_church_sirenCall_1",
+          "event": "sirenCall",
+          "name": "APPEL DE LA SIRÈNE",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Eglise du film2006 et communauté Christabella; distinguer sa secte des versions jeux.",
+          "referenceIds": [
+            "EXT49"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "film_church:reference:1",
+          "name": "Cierges alignés de la nef de 2006",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "film_church:reference:4",
+          "name": "Les cierges cessent leur inclinaison, les flammes de fond gardent leur point chaud",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "film_sanctuary",
+      "source": "film",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "hope_junction",
+      "source": "ascension",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "hope_junction:reference:1",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "versus-transition"
+    },
+    {
+      "stageId": "stilledalen",
+      "source": "ascension",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "versus-transition"
+    },
+    {
+      "stageId": "ascension_otherworld",
+      "source": "ascension",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "hospital_nightmare",
+      "source": "sh1",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "sirenCall"
+      ],
+      "interactions": [
+        {
+          "id": "hospital_nightmare_sirenCall_2",
+          "event": "sirenCall",
+          "name": "APPEL DE LA SIRÈNE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Alchemilla Otherworld de SH1, avec le Bloodsucker de la chambre 204.",
+          "referenceIds": [
+            "CL_SH1_07_NIGHTMARE_HOSPITAL"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "midwich_nightmare",
+      "source": "sh1",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "midwich_nightmare:reference:2",
+          "name": "Braises contenues dans le foyer central",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "central_nightmare",
+      "source": "sh1",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "central_nightmare:reference:2",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "sewer_resort",
+      "source": "sh1",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "sewer_resort:reference:2",
+          "name": "Ondes à niveau d’eau constant",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "south_vale",
+      "source": "sh2",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "south_vale:reference:2",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "brookhaven_roof",
+      "source": "sh2",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "brookhaven_roof:reference:2",
+          "name": "Papier retenu au décor",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "brookhaven_roof:reference:3",
+          "name": "Grille intacte avant la chute de Brookhaven",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "historical_society",
+      "source": "sh2",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "historical_society:reference:2",
+          "name": "Reflet sur le vitrage d’un cadre sombre",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "prison_meat_locker",
+      "source": "sh2",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceHookReply"
+      ],
+      "interactions": [
+        {
+          "id": "prison_meat_locker_referenceHookReply_1",
+          "event": "referenceHookReply",
+          "name": "Crochet et courte buée de fond",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Une frappe proche transmet une secousse à un crochet et une courte volute de froid.",
+          "referenceIds": [
+            "CL_SH2_10_THE_LABYRINTH"
+          ],
+          "proposalId": "prison_meat_locker:reference:3",
+          "zone": {
+            "x": 0.18,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "prison_meat_locker:reference:2",
+          "name": "Une carcasse suspendue dans la seconde chambre froide",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "prison_meat_locker:reference:3",
+          "name": "Crochet et courte buée de fond",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "lakeview",
+      "source": "sh2",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "baldwin_mansion",
+      "source": "sh2",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceClosedDoorReply"
+      ],
+      "interactions": [
+        {
+          "id": "baldwin_mansion_referenceClosedDoorReply_1",
+          "event": "referenceClosedDoorReply",
+          "name": "Battant fermé du Lounge d’Ernest",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Le battant réagit par un petit craquement après un choc voisin ; ne pas montrer un corps d’Ernest inventé.",
+          "referenceIds": [
+            "CL_SH2_BFAW02_BALDWIN_MANSION"
+          ],
+          "proposalId": "baldwin_mansion:reference:3",
+          "zone": {
+            "x": 0.5,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "baldwin_mansion:reference:3",
+          "name": "Battant fermé du Lounge d’Ernest",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "nightmare_mall",
+      "source": "sh3",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure",
+        "referenceMallGrateReply"
+      ],
+      "interactions": [
+        {
+          "id": "nightmare_mall_powerFailure_1",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Centre commercial Otherworld de SH3, comprenant l’arène souterraine de Split Worm.",
+          "referenceIds": [
+            "CL_SH3_03_NIGHTMARE_MALL"
+          ],
+          "proposalId": null
+        },
+        {
+          "id": "nightmare_mall_referenceMallGrateReply_2",
+          "event": "referenceMallGrateReply",
+          "name": "Treillis de bord de l’arène souterraine",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "La grille près du bord se déforme visuellement après une frappe lourde puis reprend lentement sa forme.",
+          "referenceIds": [
+            "CL_SH3_03_NIGHTMARE_MALL"
+          ],
+          "proposalId": "nightmare_mall:reference:3",
+          "zone": {
+            "x": 0.24,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "nightmare_mall:reference:2",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_mall:reference:3",
+          "name": "Treillis de bord de l’arène souterraine",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "hazel_subway",
+      "source": "sh3",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [
+        "trainRush"
+      ],
+      "allowedEvents": [
+        "trainRumble",
+        "powerFailure"
+      ],
+      "interactions": [
+        {
+          "id": "hazel_subway_trainRumble_1",
+          "event": "trainRumble",
+          "name": "RAME FANTÔME",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Station Hazel Street de SH3 ; danger des voies distinct du métro SH4.",
+          "referenceIds": [
+            "CL_SH3_04_SUBWAY_STATION"
+          ],
+          "proposalId": null
+        },
+        {
+          "id": "hazel_subway_powerFailure_2",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Station Hazel Street de SH3 ; danger des voies distinct du métro SH4.",
+          "referenceIds": [
+            "CL_SH3_04_SUBWAY_STATION"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "underpass_sh3",
+      "source": "sh3",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "referenceSteamPurge"
+      ],
+      "interactions": [
+        {
+          "id": "underpass_sh3_referenceSteamPurge_1",
+          "event": "referenceSteamPurge",
+          "name": "Trois jets derrière la protection",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Un robinet desserré libère trois jets de vapeur après choc proche, puis se referme.",
+          "referenceIds": [
+            "CL_SH3_05_UNDERPASS"
+          ],
+          "proposalId": "underpass_sh3:reference:3",
+          "zone": {
+            "x": 0.2,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "underpass_sh3:reference:2",
+          "name": "Ventilateur derrière sa protection",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "underpass_sh3:reference:3",
+          "name": "Trois jets derrière la protection",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "hilltop_center",
+      "source": "sh3",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "hilltop_center:reference:2",
+          "name": "Store du bureau de Monica’s Dance Studio",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "nightmare_hilltop",
+      "source": "sh3",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "nightmare_hospital_sh3",
+      "source": "sh3",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "nightmare_hospital_sh3:reference:2",
+          "name": "Traînée sombre sur le miroir",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "lakeside_sh3",
+      "source": "sh3",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "lakeside_sh3:reference:2",
+          "name": "Chevaux du Happy Carousel sur mâts fixes",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "forest_world",
+      "source": "sh4",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "forest_world:reference:2",
+          "name": "Vent distinct dans les branches et les herbes",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "building_world",
+      "source": "sh4",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "building_world:reference:2",
+          "name": "Grand ventilateur au-dessus du puits B12–B15",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "outside_room_302",
+      "source": "sh4",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "wish_house",
+      "source": "sh4",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "final_sacrament",
+      "source": "sh4",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "alchemilla_origins",
+      "source": "origins",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "alchemilla_origins:reference:3",
+          "name": "Bord de rideau dans un courant faible",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "versus-transition"
+    },
+    {
+      "stageId": "artaud_theater",
+      "source": "origins",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "artaud_theater:reference:2",
+          "name": "Bord de rideau dans un courant faible",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "artaud_theater:reference:3",
+          "name": "Lueur des projecteurs sur le fond de scène normal",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "nightmare_theater",
+      "source": "origins",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "nightmare_hospital_hc",
+      "source": "homecoming",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure"
+      ],
+      "interactions": [
+        {
+          "id": "nightmare_hospital_hc_powerFailure_2",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Cauchemar Alchemilla de Homecoming, avant le réveil d’Alex.",
+          "referenceIds": [
+            "EXT06"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "nightmare_hospital_hc:reference:3",
+          "name": "Rideau et brancard du couloir initial",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_hospital_hc:reference:4",
+          "name": "Le tissu cesse de flotter, le cadre du brancard reste un repère clair",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "police_station_hc",
+      "source": "homecoming",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure",
+        "referencePoliceBarsReply"
+      ],
+      "interactions": [
+        {
+          "id": "police_station_hc_powerFailure_1",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Commissariat de Shepherd’s Glen.",
+          "referenceIds": [
+            "EXT06"
+          ],
+          "proposalId": null
+        },
+        {
+          "id": "police_station_hc_referencePoliceBarsReply_2",
+          "event": "referencePoliceBarsReply",
+          "name": "Barreaux fermés de la cellule du commissariat",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Réaction des grilles à un impact voisin",
+          "referenceIds": [
+            "EXT06"
+          ],
+          "proposalId": "police_station_hc:reference:3",
+          "zone": {
+            "x": 0.35,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "police_station_hc:reference:1",
+          "name": "Voyant après impact",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "police_station_hc:reference:2",
+          "name": "Poussière dans la lumière de la cellule",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "police_station_hc:reference:3",
+          "name": "Barreaux fermés de la cellule du commissariat",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "police_station_hc:reference:4",
+          "name": "Le faisceau se resserre sur la cellule sans ouvrir ses barreaux",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "town_hall_hc",
+      "source": "homecoming",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "town_hall_hc:reference:2",
+          "name": "Lueur sur le pupitre de la salle publique",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "prison_hc",
+      "source": "homecoming",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure",
+        "referenceGateReply"
+      ],
+      "interactions": [
+        {
+          "id": "prison_hc_powerFailure_2",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Nom à corriger : Overlook Penitentiary; même établissement nommé dans le guide Homecoming.",
+          "referenceIds": [
+            "EXT04",
+            "EXT06"
+          ],
+          "proposalId": null
+        },
+        {
+          "id": "prison_hc_referenceGateReply_2",
+          "event": "referenceGateReply",
+          "name": "Porte de cellule Overlook Homecoming",
+          "trigger": "local-heavy-impact",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "PROPOSITION LORE · PROTOTYPE VERSUS",
+          "canonicalBasis": "Porte de cellule vibrant",
+          "referenceIds": [
+            "EXT04",
+            "EXT06"
+          ],
+          "proposalId": "prison_hc:reference:1",
+          "zone": {
+            "x": 0.68,
+            "radius": 0.15
+          },
+          "triggerLabel": "IMPACT LOURD À PROXIMITÉ",
+          "triggerDescription": "Réagit une fois à un choc lourd près de l’accessoire de fond ; le temps seul ne déclenche pas cette réaction."
+        }
+      ],
+      "referenceTracks": [
+        {
+          "id": "prison_hc:reference:1",
+          "name": "Porte de cellule Overlook Homecoming",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "prison_hc:reference:2",
+          "name": "Ombres des barreaux du Cell Block B",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "prison_hc:reference:4",
+          "name": "Les ombres des barreaux cessent leur dérive et gardent une ligne fixe",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "shepherd_house_hc",
+      "source": "homecoming",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "shepherd_house_hc:reference:2",
+          "name": "Poussière sous les chevrons du grenier normal",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "scarlet_chamber",
+      "source": "homecoming",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "curtis_shop",
+      "source": "homecoming",
+      "declaredHazard": "chainSweep",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "curtis_shop:reference:2",
+          "name": "Pendule et livres du comptoir",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "curtis_shop:reference:3",
+          "name": "Fenêtre à planches de l’atelier",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "frozen_streets",
+      "source": "shattered",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "frozen_streets:reference:1",
+          "name": "Neige dans la profondeur",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "nightmare_hospital_sm",
+      "source": "shattered",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "nightmare_hospital_sm:reference:3",
+          "name": "Lueur froide dans le mur de la chambre ER",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_hospital_sm:reference:4",
+          "name": "La pulsation du mur ER se réduit autour de la porte gelée",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "nightmare_mall_sm",
+      "source": "shattered",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "nightmare_mall_sm:reference:1",
+          "name": "Panneau de la salle Gumball sous le givre",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "nightmare_mall_sm:reference:4",
+          "name": "Le panneau froid s’éteint en quatre plages derrière le givre",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "lighthouse_sm",
+      "source": "shattered",
+      "declaredHazard": "frostWave",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "devils_pit",
+      "source": "downpour",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "devils_pit:reference:1",
+          "name": "Gouttes sous les traverses de la cavité",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "centennial_building",
+      "source": "downpour",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "centennial_building:reference:2",
+          "name": "Poussière dans un faisceau de fond",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "centennial_building:reference:1",
+          "name": "Papier retenu au décor",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "st_marias",
+      "source": "downpour",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "st_marias:reference:1",
+          "name": "Bord de rideau dans un courant faible",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "downpour_streets",
+      "source": "downpour",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "downpour_streets:reference:1",
+          "name": "Pluie de fond sur Pearl Creek",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "downpour_streets:reference:2",
+          "name": "Ondes des petites flaques de bordure",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "otherworld_void",
+      "source": "downpour",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [
+        "voidPull"
+      ],
+      "allowedEvents": [
+        "voidPull"
+      ],
+      "interactions": [
+        {
+          "id": "otherworld_void_voidPull_1",
+          "event": "voidPull",
+          "name": "ATTRACTION DU VIDE",
+          "trigger": "time-or-first-heavy-impact",
+          "triggerLabel": "IMPACT LOURD / PREMIER TEMPS",
+          "triggerDescription": "Réagit au premier coup lourd, à une rupture d’armure, à un rebond au sol ou au délai initial du lieu.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Poursuites du Void; une arène versus fixe serait une adaptation.",
+          "referenceIds": [
+            "EXT10"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "anne_fight",
+      "source": "downpour",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "arcade_city",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "arcade_city:reference:1",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "arcade_city:reference:2",
+          "name": "Enseigne intermittente",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_hospital",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "arcade_hospital:reference:1",
+          "name": "Bord de rideau dans un courant faible",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_hospital_roof",
+      "source": "arcade",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_historical",
+      "source": "arcade",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_prison",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "arcade_graveyard",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "arcade_toluca_lake",
+      "source": "arcade",
+      "declaredHazard": "bloodTide",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "arcade_toluca_lake:reference:1",
+          "name": "Houle basse au fond du lac",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "arcade_toluca_lake:reference:2",
+          "name": "Nappes de brume à deux vitesses",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_1918",
+      "source": "arcade",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_1993",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "arcade_mall",
+      "source": "arcade",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "arcade_amusement",
+      "source": "arcade",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "villa_rooftop",
+      "source": "shortmessage",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "villa_stairwell",
+      "source": "shortmessage",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure"
+      ],
+      "interactions": [
+        {
+          "id": "villa_stairwell_powerFailure_2",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Escaliers de la Villa, sous-lieu du complexe.",
+          "referenceIds": [
+            "EXT30"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "dark_shrine_corridors",
+      "source": "shf",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "dark_shrine_corridors:reference:2",
+          "name": "Reflet rouge contenu au meuble de l’autel",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine_corridors:reference:3",
+          "name": "Reflet sur les boiseries de l’autel",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine_corridors:reference:1",
+          "name": "Cierges du petit autel Inari",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "shimizu_residence",
+      "source": "shf",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "shimizu_residence:reference:1",
+          "name": "Vaisselle sur la table ronde de la salle à manger",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "shimizu_residence:reference:4",
+          "name": "Les deux reflets de vaisselle se rapprochent des rebords immobiles",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "dark_shrine_main",
+      "source": "shf",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "dark_shrine_main:reference:1",
+          "name": "Braseros du premier seuil rituel",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine_main:reference:2",
+          "name": "Panneaux du premier seuil rituel",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "dark_shrine_main:reference:3",
+          "name": "Lueur sur la porte rituelle fermée",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "corrupted_ebisugaoka",
+      "source": "shf",
+      "declaredHazard": "petalBloom",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "corrupted_ebisugaoka:reference:1",
+          "name": "Vrilles confinées à la bordure",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "corrupted_ebisugaoka:reference:2",
+          "name": "Pétales rouges devant la résidence",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "corrupted_ebisugaoka:reference:3",
+          "name": "Brume devant les tuiles de la résidence",
+          "coverage": "partial-visual-prototype"
+        },
+        {
+          "id": "corrupted_ebisugaoka:reference:4",
+          "name": "Les pétales se posent visuellement et la brume voile les tuiles",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-altered"
+    },
+    {
+      "stageId": "return_streets",
+      "source": "film",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [
+        {
+          "id": "return_streets:reference:1",
+          "name": "Cendre dans la profondeur",
+          "coverage": "partial-visual-prototype"
+        }
+      ],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "return_brookhaven",
+      "source": "film",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "return_lakeview",
+      "source": "film",
+      "declaredHazard": "emberFall",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "return_portrait_room",
+      "source": "film",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "st_amelia_marina",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "st_amelia_residential",
+      "source": "townfall",
+      "declaredHazard": "fallingDebris",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    },
+    {
+      "stageId": "townfall_medical",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "ceg_tower",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "clara_woods",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "clara_woods_different",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [],
+      "interactions": [],
+      "referenceTracks": [],
+      "worldState": "unresolved"
+    },
+    {
+      "stageId": "alternate_facility",
+      "source": "townfall",
+      "declaredHazard": "staticBurst",
+      "allowedHazards": [],
+      "allowedEvents": [
+        "powerFailure"
+      ],
+      "interactions": [
+        {
+          "id": "alternate_facility_powerFailure_2",
+          "event": "powerFailure",
+          "name": "PANNE GÉNÉRALE",
+          "trigger": "otherworld-halfway",
+          "triggerLabel": "MI-CHEMIN OTHERWORLD",
+          "triggerDescription": "Réagit lorsque la transformation visuelle et matérielle du lieu dépasse la moitié de sa progression.",
+          "fidelity": "adaptation-versus-proposee",
+          "fidelityLabel": "MOTIF LORE · RÈGLE VERSUS",
+          "canonicalBasis": "Centre de commande/auxiliary room documenté; nom Alternate Facility est éditorial à rapprocher du plan exact.",
+          "referenceIds": [
+            "EXT64"
+          ],
+          "proposalId": null
+        }
+      ],
+      "referenceTracks": [],
+      "worldState": "fixed-normal"
+    }
+  ],
+  "counts": {
+    "bosses": 75,
+    "roles": {
+      "combatant": 41,
+      "stationary-boss": 12,
+      "multi-body": 4,
+      "scripted-encounter": 10,
+      "environmental-obstacle": 3,
+      "unverified": 3,
+      "noncombatant": 2
+    },
+    "props": 417,
+    "uniqueMotifs": 126,
+    "stages": 123
+  }
+}
