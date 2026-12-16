@@ -29,6 +29,10 @@ Le [registre graphique](production/franchise-graphic-manifest-inventory-20261215
 
 Le [registre des lacunes runtime](production/franchise-runtime-gap-inventory-20261216.json) extrait les associations générées du 27 novembre : 1 101 commandes désactivées, 262 Dénouements individuels non rédigés, 44 profils sans récit jouable et quatre problèmes de raccord. Les commandes désactivées et profils hors duel ne sont pas automatiquement des défauts. Aucun test runtime nouveau n'a été exécuté.
 
+### Variantes et éditions — 16 décembre 2026
+
+Le [registre des variantes et éditions](production/franchise-variant-edition-inventory-20261216.json) distingue 80 relations de variante, dont 32 liens explicites vers un profil existant et 48 libellés sans identifiant de base. 117 profils n'ont pas de champ d'édition de référence renseigné. Aucun lien explicite ne pointe vers un identifiant absent. Les rapprochements nominaux proposés ne sont pas validés automatiquement ; les costumes, formes anatomiques, éditions et adaptations restent distincts.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
