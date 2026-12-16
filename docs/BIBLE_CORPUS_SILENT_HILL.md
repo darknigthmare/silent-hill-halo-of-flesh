@@ -278,3 +278,7 @@ Ce corpus est un état documenté au 19 novembre 2026. Il organise les preuves e
 ### Collaboration Dead by Daylight
 
 [Registre des costumes](production/franchise-dbd-cosmetics-20261216.json) : 16 entrées publiées recensées, dont 10 attestées par l'éditeur et 6 par une source secondaire. Une tenue annoncée pour 2027 reste séparée. Aucun asset crossover dédié n'est certifié.
+
+### Autres collaborations sous licence
+
+Le [registre des collaborations](production/franchise-crossover-census-20261216.json) recense 30 entrées Dark Deception, Super Bomberman R 2, Power Pro et State of Survival. Les deux dernières collaborations sont des pistes de couverture à raccorder au corpus principal. Aucun asset dédié n'est certifié ; les sources secondaires doivent être recoupées.
