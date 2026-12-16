@@ -274,3 +274,7 @@ L’audit initial du classeur a réussi en lecture seule. Une seconde importatio
 
 Ce corpus est un état documenté au 19 novembre 2026. Il organise les preuves et les prochaines études, sans promettre un inventaire mondial de toute exploitation commerciale de la marque.
 
+
+### Collaboration Dead by Daylight
+
+[Registre des costumes](production/franchise-dbd-cosmetics-20261216.json) : 16 entrées publiées recensées, dont 10 attestées par l'éditeur et 6 par une source secondaire. Une tenue annoncée pour 2027 reste séparée. Aucun asset crossover dédié n'est certifié.
