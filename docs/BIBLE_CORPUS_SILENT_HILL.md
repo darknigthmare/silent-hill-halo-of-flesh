@@ -37,6 +37,10 @@ Le [registre des variantes et éditions](production/franchise-variant-edition-in
 
 La [file de résolution](production/franchise-edition-resolution-backlog-20261216.json) classe les 48 liens sans base explicite : 28 candidats nominaux uniques, 8 ambigus, 12 sans correspondance exacte. Elle rattache les 117 éditions non renseignées aux métadonnées de leur groupe, dont 5 profils film à désambiguïser. Aucun lien ni édition exacte n'est validé par simple correspondance nominale.
 
+### Œuvres secondaires — pistes de recensement
+
+Le [registre des œuvres secondaires](production/franchise-secondary-works-backlog-20261216.json) ajoute 44 pistes nominatives réparties sur 15 œuvres et 38 fiches de recherche par notice sans groupe runtime. Les noms sont des pistes non vérifiées, parfois déjà présentes dans les registres précédents ; les liens bibliographiques des œuvres ne prouvent pas les identités individuelles. Aucun ajout runtime ni absence confirmée n'est déduit de ces pistes.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
