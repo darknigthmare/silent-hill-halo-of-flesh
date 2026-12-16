@@ -33,6 +33,10 @@ Le [registre des lacunes runtime](production/franchise-runtime-gap-inventory-202
 
 Le [registre des variantes et éditions](production/franchise-variant-edition-inventory-20261216.json) distingue 80 relations de variante, dont 32 liens explicites vers un profil existant et 48 libellés sans identifiant de base. 117 profils n'ont pas de champ d'édition de référence renseigné. Aucun lien explicite ne pointe vers un identifiant absent. Les rapprochements nominaux proposés ne sont pas validés automatiquement ; les costumes, formes anatomiques, éditions et adaptations restent distincts.
 
+### File de résolution des variantes et éditions
+
+La [file de résolution](production/franchise-edition-resolution-backlog-20261216.json) classe les 48 liens sans base explicite : 28 candidats nominaux uniques, 8 ambigus, 12 sans correspondance exacte. Elle rattache les 117 éditions non renseignées aux métadonnées de leur groupe, dont 5 profils film à désambiguïser. Aucun lien ni édition exacte n'est validé par simple correspondance nominale.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
