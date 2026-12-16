@@ -45,6 +45,10 @@ Le [registre des œuvres secondaires](production/franchise-secondary-works-backl
 
 Le [recensement mobile](production/franchise-mobile-source-census-20261216.json) ajoute 92 entrées documentées par les guides spécialisés des trois jeux (42 Orphan, 24 Mobile 2, 26 Mobile 3). Les noms descriptifs de monstres ne sont pas des appellations officielles. Aucun groupe mobile dédié n'existe dans le moteur ; les assets individuels et la fidélité visuelle restent à vérifier. Recensement partiel, à compléter sur les jeux originaux.
 
+### Book of Memories et Mobile DX — recensement sourcé
+
+Le [registre complémentaire](production/franchise-bom-dx-source-census-20261216.json) indexe 74 entrées nominatives, dont 20 salles BoM, les deux ennemis DLC déjà présents dans le roster, accessoires, artefacts et pistes d'armes. Le communiqué PlayStation confirme 10 armes DLC tandis que la liste secondaire en nomme 11 : écart à résoudre. Les cinq entrées Mobile DX ne constituent pas un bestiaire exhaustif. Les assets restent à contrôler.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
