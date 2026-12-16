@@ -282,3 +282,7 @@ Ce corpus est un état documenté au 19 novembre 2026. Il organise les preuves e
 ### Autres collaborations sous licence
 
 Le [registre des collaborations](production/franchise-crossover-census-20261216.json) recense 30 entrées Dark Deception, Super Bomberman R 2, Power Pro et State of Survival. Les deux dernières collaborations sont des pistes de couverture à raccorder au corpus principal. Aucun asset dédié n'est certifié ; les sources secondaires doivent être recoupées.
+
+### Play Novel — scènes et scénarios
+
+Le [registre Play Novel](production/franchise-play-novel-census-20261216.json) recense 26 entrées documentées, six scénarios et le total rapporté de 32 cartes. Les scénarios saisonniers non documentés ne sont pas reconstruits comme contenu officiel. Les lieux et personnages déjà connus nécessitent une comparaison d'édition avant toute création d'asset.
