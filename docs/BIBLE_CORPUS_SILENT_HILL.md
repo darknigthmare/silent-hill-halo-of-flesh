@@ -1,5 +1,54 @@
 # Bible du corpus — Silent Hill
 
+## Inventaire nominatif de production — 15 décembre 2026
+
+Le [registre nominatif JSON](production/franchise-inventory-20261215.json) recense les 230 profils, 123 stages et 55 commandes projectile sans bitmap dédié, avec les SHA des sources. Il distingue les candidats visuels, les absences et les vues historiques à revoir. Les 78 propositions d'extension humaine sont à vérifier par œuvre et alias ; elles ne sont pas admises automatiquement au combat. Le registre ne certifie pas la fidélité 1:1 et ne prétend pas couvrir tous les éléments des 66 notices. Les armes, costumes, véhicules, machines, objets et supports secondaires restent à inventorier individuellement. Aucun changement runtime ni classeur dans cette passe.
+
+### Registres complémentaires
+
+- [Croisement des 66 notices, 4 600 commandes et 230 profils graphiques](production/franchise-inventory-crosswalk-20261215.json).
+- [216 pistes nominatives d’extension](production/franchise-expansion-candidates-20261215.json) : 78 armes, 13 véhicules, 2 entités mécaniques, 35 objets, 54 lieux, 12 pistes de costumes, 20 personnages et 2 ennemis. Ces pistes ne sont pas des absences confirmées ; les références, alias et assets doivent être vérifiés. Les deux entités mécaniques sont déjà cataloguées dans le roster. Les groupes de costumes doivent être détaillés individuellement.
+
+### Contrôle des doublons et couverture par œuvre
+
+Le [registre de comparaison](production/franchise-candidate-review-20261215.json) couvre les 294 pistes et les 66 notices. Deux correspondances nominales exactes sont détectées : Little Baroness (`arcade_ship`) et Wheelman (`downpour_wheelman_116`). Les 292 autres ne sont pas déclarées absentes sans contrôle des alias et assets. 38 notices n'ont aucun groupe runtime associé ; les supports documentaires et éditions ne nécessitent pas automatiquement un groupe propre. Les liens agrégés ne prouvent pas la couverture d'une édition.
+
+### Boss, décors et environnement
+
+Le [registre boss et environnement](production/franchise-boss-environment-inventory-20261215.json) recense 75 profils boss, leurs rôles, variantes et lacunes graphiques, ainsi que 417 occurrences de motifs de décor (126 noms distincts) et les dangers, interactions et pistes de référence des 123 stages. Un motif déclaré n'est pas une preuve de sprite indépendant ; la présence physique et la fidélité des assets restent à contrôler.
+
+### Narration, Dénouements, projectiles et équipements
+
+Le [registre narration et effets](production/franchise-narrative-effects-inventory-20261215.json) indexe les 460 Dénouements individuels, 123 Dénouements de stage, 15 Chroniques, 11 définitions bitmap de projectile, 6 chemins d'illustrations narratives et les propositions de présentation des 230 profils. Les 49 champs d'arme non vides incluent la valeur `none` ; les 20 autres motifs distincts ne constituent pas une preuve d'asset indépendant. Les définitions et propositions ne prouvent ni leur réalisation complète ni une fidélité 1:1.
+
+### Inventaire des manifestes graphiques
+
+Le [registre graphique](production/franchise-graphic-manifest-inventory-20261215.json) recense 668 références (204 portraits, 270 images de combat, 194 images de stage), soit 664 chemins distincts et 820 309 606 octets déclarés. Il conserve les calques, variantes, dimensions et empreintes disponibles. Le comptage porte sur les manifestes et non sur la présence physique vérifiée des fichiers ; il ne remplace pas les critères d'admission du bilan vague 32.
+
+### Lacunes runtime individualisées — 16 décembre 2026
+
+Le [registre des lacunes runtime](production/franchise-runtime-gap-inventory-20261216.json) extrait les associations générées du 27 novembre : 1 101 commandes désactivées, 262 Dénouements individuels non rédigés, 44 profils sans récit jouable et quatre problèmes de raccord. Les commandes désactivées et profils hors duel ne sont pas automatiquement des défauts. Aucun test runtime nouveau n'a été exécuté.
+
+### Variantes et éditions — 16 décembre 2026
+
+Le [registre des variantes et éditions](production/franchise-variant-edition-inventory-20261216.json) distingue 80 relations de variante, dont 32 liens explicites vers un profil existant et 48 libellés sans identifiant de base. 117 profils n'ont pas de champ d'édition de référence renseigné. Aucun lien explicite ne pointe vers un identifiant absent. Les rapprochements nominaux proposés ne sont pas validés automatiquement ; les costumes, formes anatomiques, éditions et adaptations restent distincts.
+
+### File de résolution des variantes et éditions
+
+La [file de résolution](production/franchise-edition-resolution-backlog-20261216.json) classe les 48 liens sans base explicite : 28 candidats nominaux uniques, 8 ambigus, 12 sans correspondance exacte. Elle rattache les 117 éditions non renseignées aux métadonnées de leur groupe, dont 5 profils film à désambiguïser. Aucun lien ni édition exacte n'est validé par simple correspondance nominale.
+
+### Œuvres secondaires — pistes de recensement
+
+Le [registre des œuvres secondaires](production/franchise-secondary-works-backlog-20261216.json) ajoute 44 pistes nominatives réparties sur 15 œuvres et 38 fiches de recherche par notice sans groupe runtime. Les noms sont des pistes non vérifiées, parfois déjà présentes dans les registres précédents ; les liens bibliographiques des œuvres ne prouvent pas les identités individuelles. Aucun ajout runtime ni absence confirmée n'est déduit de ces pistes.
+
+### Trilogie mobile — recensement sur sources
+
+Le [recensement mobile](production/franchise-mobile-source-census-20261216.json) ajoute 92 entrées documentées par les guides spécialisés des trois jeux (42 Orphan, 24 Mobile 2, 26 Mobile 3). Les noms descriptifs de monstres ne sont pas des appellations officielles. Aucun groupe mobile dédié n'existe dans le moteur ; les assets individuels et la fidélité visuelle restent à vérifier. Recensement partiel, à compléter sur les jeux originaux.
+
+### Book of Memories et Mobile DX — recensement sourcé
+
+Le [registre complémentaire](production/franchise-bom-dx-source-census-20261216.json) indexe 74 entrées nominatives, dont 20 salles BoM, les deux ennemis DLC déjà présents dans le roster, accessoires, artefacts et pistes d'armes. Le communiqué PlayStation confirme 10 armes DLC tandis que la liste secondaire en nomme 11 : écart à résoudre. Les cinq entrées Mobile DX ne constituent pas un bestiaire exhaustif. Les assets restent à contrôler.
+
 ## Guide et extensions associés — 27 novembre 2026
 
 Le [guide général de combat est intégré au contexte de Halo of Flesh](COMBAT_GAMES_GUIDE_INTEGRATION.md).
@@ -225,3 +274,15 @@ L’audit initial du classeur a réussi en lecture seule. Une seconde importatio
 
 Ce corpus est un état documenté au 19 novembre 2026. Il organise les preuves et les prochaines études, sans promettre un inventaire mondial de toute exploitation commerciale de la marque.
 
+
+### Collaboration Dead by Daylight
+
+[Registre des costumes](production/franchise-dbd-cosmetics-20261216.json) : 16 entrées publiées recensées, dont 10 attestées par l'éditeur et 6 par une source secondaire. Une tenue annoncée pour 2027 reste séparée. Aucun asset crossover dédié n'est certifié.
+
+### Autres collaborations sous licence
+
+Le [registre des collaborations](production/franchise-crossover-census-20261216.json) recense 30 entrées Dark Deception, Super Bomberman R 2, Power Pro et State of Survival. Les deux dernières collaborations sont des pistes de couverture à raccorder au corpus principal. Aucun asset dédié n'est certifié ; les sources secondaires doivent être recoupées.
+
+### Play Novel — scènes et scénarios
+
+Le [registre Play Novel](production/franchise-play-novel-census-20261216.json) recense 26 entrées documentées, six scénarios et le total rapporté de 32 cartes. Les scénarios saisonniers non documentés ne sont pas reconstruits comme contenu officiel. Les lieux et personnages déjà connus nécessitent une comparaison d'édition avant toute création d'asset.
