@@ -715,7 +715,7 @@ Références : [Silent Hill 2 (2001) — Enemies](https://www.silenthillmemories
 
 | Input | Coup | Exécution | Catégorie | Frames S/A/R du prototype | Dégâts | Portée | Fidélité | Base de l’adaptation |
 |---|---|---|---|---:|---:|---:|---|---|
-| `L` | Percussion du corps rampant — coup bref | Activée | normal / mid | 5/3/9 | 31 | 55 | COMPOSITE LORE-FRIENDLY | Percussion rampante : Se déplace rapidement couché au sol, bras enfermés dans la chair, et percute James depuis ce rampement. |
+| `L` | Percussion du corps rampant — coup bref | Activée | normal / low | 5/3/9 | 31 | 55 | COMPOSITE LORE-FRIENDLY | Percussion rampante : Se déplace rapidement couché au sol, bras enfermés dans la chair, et percute James depuis ce rampement. |
 | `→ + L` | Percussion du corps rampant — approche | Activée | command-normal / mid | 7/4/12 | 41 | 72 | COMPOSITE LORE-FRIENDLY | Percussion rampante : Se déplace rapidement couché au sol, bras enfermés dans la chair, et percute James depuis ce rampement. |
 | `↓ + L` | Percussion du corps rampant — frappe basse | Activée | normal / low | 6/4/11 | 34 | 62 | COMPOSITE LORE-FRIENDLY | Percussion rampante : Se déplace rapidement couché au sol, bras enfermés dans la chair, et percute James depuis ce rampement. |
 | `AIR + L` | Percussion du corps rampant — coup en retombée | Désactivée — Le corps documenté ne permet pas ce saut libre. | aerial / overhead | 5/5/10 | 36 | 60 | ADAPTATION VERSUS | Percussion rampante : Se déplace rapidement couché au sol, bras enfermés dans la chair, et percute James depuis ce rampement. |
